@@ -1,0 +1,9 @@
+# Multisim backup / temporary files
+*(Security copy)*
+*.ms14.bak
+*.tmp
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
